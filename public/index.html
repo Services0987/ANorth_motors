@@ -4,7 +4,7 @@
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#050505" />
-        
+        <link rel="icon" type="image/svg+xml" href="%PUBLIC_URL%/AutoNorth-logo.svg" />
         <!-- Primary Meta Tags -->
         <title>AutoNorth Motors | Premium New & Used Vehicles Edmonton, Alberta</title>
         <meta name="title" content="AutoNorth Motors | Premium New & Used Vehicles Edmonton, Alberta" />
@@ -89,6 +89,14 @@
         src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"
         /></noscript>
         <!-- End Meta Pixel Code -->
+
+        <!-- Theme flash-prevention: set data-theme synchronously before first paint -->
+        <script>
+          (function() {
+            var theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', theme);
+          })();
+        </script>
     </head>
     <body>
         <noscript>You need to enable JavaScript to run this app.</noscript>
